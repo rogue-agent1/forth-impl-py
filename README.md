@@ -1,1 +1,5 @@
-# forth-impl-py\n\nZero-dependency Python CLI.\n\n```bash\npython3 forth_impl.py\n```\n
+# forth-impl-py
+
+Forth interpreter with stack operations and definitions
+
+Zero-dependency Python. Stdlib only.
